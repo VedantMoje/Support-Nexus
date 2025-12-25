@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Check_case_and_installed_product_account</fullName>
+    <active>true</active>
+    <errorConditionFormula>AccountId  &lt;&gt;  Installed_Product__r.Account__r.Id</errorConditionFormula>
+    <errorMessage>Selected Installed Product does not belong to the chosen Account.</errorMessage>
+</ValidationRule>
